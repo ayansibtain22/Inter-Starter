@@ -1,0 +1,4 @@
+when you type a url into a browser, it sends it to a DNS server. 
+the DNS server then sends the corresponding ip address to the browser. 
+the browser then establishes contact with the server belonging to this ip address using TCP/IP protocols. 
+it then sends a request to this server to forward the intended page and then displays it for the user. 
