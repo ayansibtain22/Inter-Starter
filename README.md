@@ -1,4 +1,4 @@
 ### 🧑‍💻 Intern Profiles
 - Ayan
-  - University: Lacas ALJT
+  - college: Lacas ALJT
   - GitHub: https://github.com/ayansibtain22
